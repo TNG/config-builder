@@ -1,6 +1,9 @@
 {
   "extends": [
-    "config:base",
+    "config:recommended",
     ":gitSignOff"
-  ]
+  ],
+  "gradle-wrapper": {
+    "enabled": false
+  }
 }
